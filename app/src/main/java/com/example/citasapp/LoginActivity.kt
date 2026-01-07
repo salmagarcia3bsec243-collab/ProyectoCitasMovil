@@ -40,7 +40,7 @@ class LoginActivity : AppCompatActivity() {
                     finish()
                 }
 
-                correo == "cliente" && password == "789" -> {
+                correo == "cliente" && password == "7890" -> {
                     Toast.makeText(this, "Bienvenido Cliente", Toast.LENGTH_SHORT).show()
                     startActivity(Intent(this, ClienteActivity::class.java))
                     finish()
