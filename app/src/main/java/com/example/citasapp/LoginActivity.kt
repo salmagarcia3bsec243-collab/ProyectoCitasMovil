@@ -28,19 +28,19 @@ class LoginActivity : AppCompatActivity() {
             }
 
             when {
-                correo == "admin" && password == "123" -> {
+                correo == "admin" && password == "1230" -> {
                     Toast.makeText(this, "Bienvenido Administrador", Toast.LENGTH_SHORT).show()
                     startActivity(Intent(this, AdminActivity::class.java))
                     finish()
                 }
 
-                correo == "prestador" && password == "456" -> {
+                correo == "prestador" && password == "4560" -> {
                     Toast.makeText(this, "Bienvenido Prestador", Toast.LENGTH_SHORT).show()
                     startActivity(Intent(this, PrestadorActivity::class.java))
                     finish()
                 }
 
-                correo == "cliente" && password == "789" -> {
+                correo == "cliente" && password == "7890" -> {
                     Toast.makeText(this, "Bienvenido Cliente", Toast.LENGTH_SHORT).show()
                     startActivity(Intent(this, ClienteActivity::class.java))
                     finish()
